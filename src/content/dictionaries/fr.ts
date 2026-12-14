@@ -1,0 +1,243 @@
+import type { Dictionary } from "../types";
+
+export const fr: Dictionary = {
+  meta: {
+    title: "Oussama Chkir · Développeur Web Full Stack à Sfax, Tunisie",
+    description:
+      "J’aide les entreprises à créer des sites rapides, à gagner en visibilité grâce au SEO et à vendre en ligne avec l’e-commerce. WordPress, Next.js, PHP et maintenance serveur.",
+    ogAlt: "Oussama Chkir, Développeur Web Full Stack. Sites rapides, SEO et e-commerce.",
+  },
+  a11y: {
+    skipToContent: "Aller au contenu",
+    openMenu: "Ouvrir le menu",
+    closeMenu: "Fermer le menu",
+    switchLanguage: "Read in English",
+    portraitAlt: "Portrait d’Oussama Chkir",
+    externalLink: "s’ouvre dans un nouvel onglet",
+  },
+  nav: {
+    menu: "Menu",
+    close: "Fermer",
+    localTime: "Heure locale",
+    links: [
+      { href: "#services", label: "Services" },
+      { href: "#work", label: "Projets" },
+      { href: "#experience", label: "Expérience" },
+      { href: "#process", label: "Méthode" },
+      { href: "#about", label: "À propos" },
+      { href: "#contact", label: "Contact" },
+    ],
+  },
+  cta: {
+    startProject: "Démarrer un projet",
+    seeWork: "Voir mes projets",
+  },
+  hero: {
+    role: "Développeur Web Full Stack",
+    location: "[ Sfax // Tunisie ]",
+    message:
+      "J’aide les entreprises à créer des sites rapides, à gagner en visibilité grâce au SEO et à vendre en ligne avec l’e-commerce.",
+  },
+  statement: {
+    label: "// Ce que je fais",
+    text: "Votre site doit être rapide, visible sur Google et transformer vos visiteurs en clients. Je le développe, je le mets en ligne et je l’entretiens, du site vitrine à la boutique en ligne complète.",
+    sub: "Je développe pour des entreprises depuis 2021, surtout avec WordPress, Next.js et PHP, et je maintiens leurs serveurs. Un seul développeur, un seul contact, du premier appel à la mise en ligne.",
+    tagsLabel: "Outils principaux",
+    tags: ["WordPress", "Next.js", "PHP", "Maintenance serveur"],
+  },
+  services: {
+    label: "// Services",
+    title: "Ce que je peux faire pour vous",
+    aside: "Quatre façons de vous aider",
+    includesLabel: "Ce qui est inclus",
+    stackLabel: "Technologies",
+    items: [
+      {
+        id: "websites",
+        title: "Sites d’entreprise",
+        benefit: "Un site rapide et clair qui explique ce que vous faites et permet de vous contacter facilement.",
+        includes: [
+          "Pages réalisées à partir de votre maquette ou d’une mise en page épurée",
+          "Contenu modifiable par vous-même",
+          "Pensé mobile d’abord, rapide sur tous les écrans",
+          "Une ou plusieurs langues",
+        ],
+        stack: ["WordPress", "Next.js", "PHP"],
+      },
+      {
+        id: "seo",
+        title: "Amélioration SEO",
+        benefit: "Plus de personnes vous trouvent sur Google, sans payer chaque clic.",
+        includes: [
+          "Audit SEO technique",
+          "Amélioration de la vitesse des pages",
+          "SEO on-page : titres, descriptions, données structurées",
+          "Structure du contenu et maillage interne",
+        ],
+        stack: ["Lighthouse", "Search Console", "Schema.org"],
+      },
+      {
+        id: "ecommerce",
+        title: "E-commerce",
+        benefit: "Une boutique en ligne simple à gérer et sûre pour vos clients.",
+        includes: [
+          "WooCommerce ou boutique sur mesure",
+          "Paiement en ligne",
+          "Gestion des produits et des stocks",
+          "Sécurité de la boutique et des clients",
+        ],
+        stack: ["WordPress", "WooCommerce"],
+      },
+      {
+        id: "maintenance",
+        title: "Maintenance et sécurité",
+        benefit: "Votre site reste en ligne, à jour et protégé. Vous vous concentrez sur votre activité.",
+        includes: [
+          "Mises à jour du cœur, des thèmes et des extensions",
+          "Renforcement de la sécurité et nettoyage des malwares",
+          "Entretien du serveur",
+          "Corrections de bugs quand vous en avez besoin",
+        ],
+        stack: ["Maintenance serveur", "Sécurité serveur", "Docker", "Bash"],
+      },
+    ],
+  },
+  projects: {
+    label: "// Projets choisis",
+    title: "Mes projets",
+    aside: "Créés et gérés seul",
+    columns: { index: "#", project: "Projet", type: "Type", status: "Statut" },
+    problem: "Le problème",
+    built: "Ce que j’ai construit",
+    stack: "Technologies",
+    role: "Mon rôle",
+    status: "Statut",
+    links: "Liens",
+    readCase: "Lire l’étude de cas",
+    backToWork: "Retour aux projets",
+    nextProject: "Projet suivant",
+    gallery: "Écrans",
+  },
+  ctaBand: {
+    text: "Un projet en tête ?",
+  },
+  experience: {
+    label: "// En entreprise",
+    title: "Expérience",
+    titleAccent: "depuis 2022",
+    columns: { period: "Période", company: "Entreprise", role: "Poste", focus: "Missions", status: "Statut" },
+    current: "En cours",
+    past: "Terminé",
+    companyProjectsTitle: "Projets en entreprise",
+    companyProjectsColumns: { project: "Projet", company: "Entreprise", what: "Ce que j’ai fait", stack: "Technologies", link: "Lien" },
+  },
+  skills: {
+    label: "// Compétences",
+    title: "Les outils de mon quotidien",
+    groups: [
+      {
+        title: "Backend",
+        items: ["PHP", "API REST", "MySQL", "Node.js", "NestJS", "MongoDB", "Laravel", "Symfony", "Java", "Spring Boot", "Oracle"],
+      },
+      { title: "Front-end", items: ["Next.js", "React", "TypeScript", "JavaScript", "HTML", "CSS"] },
+      {
+        title: "CMS et e-commerce",
+        items: ["Thèmes et extensions WordPress", "ACF", "WooCommerce", "Sitepackages TYPO3", "TypoScript"],
+      },
+      { title: "Mobile", items: ["React Native", "Expo", "EAS"] },
+      {
+        title: "DevOps",
+        items: ["Maintenance serveur", "Sécurité", "Docker", "Docker Compose", "Scripts Bash", "CI/CD", "Git"],
+      },
+    ],
+  },
+  process: {
+    label: "// Méthode",
+    title: "Quatre étapes simples",
+    steps: [
+      {
+        title: "Découvrir",
+        text: "On parle de votre activité, de vos clients et de vos objectifs. Je propose la solution la plus simple qui fonctionne.",
+      },
+      {
+        title: "Concevoir",
+        text: "Je prépare les pages, le contenu et les fonctionnalités. Vous validez la structure avant la première ligne de code.",
+      },
+      {
+        title: "Développer",
+        text: "J’écris un code propre, je teste sur mobile et ordinateur, et je vous tiens informé à chaque étape.",
+      },
+      {
+        title: "Lancer et optimiser",
+        text: "Je mets votre site en ligne, je vérifie la vitesse et le SEO, et je continue à l’améliorer après le lancement.",
+      },
+    ],
+  },
+  about: {
+    label: "// À propos",
+    title: "Bonjour, je suis Oussama",
+    story: [
+      "Je suis développeur web full stack, basé à Sfax, en Tunisie.",
+      "J’ai commencé par l’intégration front-end, puis je suis passé à PHP et WordPress, et j’ai dirigé une équipe de développeurs. Aujourd’hui, je crée des sites d’entreprise et des boutiques en ligne avec WordPress et Next.js, je maintiens leurs serveurs et je développe mes propres produits, comme Nutrika et Athletx.",
+      "Je tiens à un code propre, rapide et sécurisé. C’est ce qui garde un site utile pendant des années, pas seulement le jour du lancement.",
+    ],
+    educationLabel: "Formation",
+    education: {
+      degree: "Master en génie logiciel",
+      school: "IPSAS, Sfax",
+      year: "2021",
+    },
+    languagesLabel: "Langues",
+    languages: [
+      { name: "Arabe", level: "Langue maternelle" },
+      { name: "Français", level: "Courant" },
+      { name: "Anglais", level: "Courant" },
+    ],
+    workStyle: "Habitué aux équipes Agile, aux revues de code et aux outils comme Git, Jira et Bitbucket.",
+  },
+  contact: {
+    label: "// Contact",
+    title: "Construisons votre projet",
+    intro: "Dites-moi ce dont vous avez besoin. Je vous réponds par e-mail avec une prochaine étape claire.",
+    directLabel: "Ou écrivez-moi directement",
+    form: {
+      name: "Votre nom",
+      company: "Entreprise",
+      companyOptional: "facultatif",
+      email: "E-mail",
+      service: "Service souhaité",
+      servicePlaceholder: "Choisissez un service",
+      serviceOptions: [
+        { value: "websites", label: "Site d’entreprise" },
+        { value: "seo", label: "Amélioration SEO" },
+        { value: "ecommerce", label: "E-commerce" },
+        { value: "maintenance", label: "Maintenance et sécurité" },
+        { value: "other", label: "Autre chose" },
+      ],
+      message: "Message",
+      messagePlaceholder: "Quelques mots sur votre activité et votre besoin.",
+      submit: "Envoyer le message",
+      sending: "Envoi…",
+      success: "Merci. Votre message est bien parti. Je vous réponds par e-mail.",
+      error: "Une erreur est survenue. Réessayez ou écrivez-moi directement.",
+      notConfigured: "Le formulaire n’est pas encore connecté. Écrivez-moi directement par e-mail.",
+      rateLimited: "Trop de messages en peu de temps. Merci de patienter quelques minutes.",
+      errors: {
+        name: "Merci d’indiquer votre nom.",
+        email: "Merci d’indiquer une adresse e-mail valide.",
+        service: "Merci de choisir un service.",
+        message: "Merci d’écrire un message d’au moins 10 caractères.",
+      },
+    },
+  },
+  footer: {
+    rights: "Tous droits réservés.",
+    note: "Conçu et développé par Oussama Chkir à Sfax, Tunisie.",
+    backToTop: "Retour en haut",
+  },
+  notFound: {
+    title: "Page introuvable",
+    text: "Cette page n’existe pas ou a été déplacée.",
+    back: "Retour à l’accueil",
+  },
+};
